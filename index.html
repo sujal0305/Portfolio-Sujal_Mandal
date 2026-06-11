@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sujal Mandal — Web Developer & IT Professional</title>
+  <meta name="description" content="Portfolio of Sujal Mandal — Web Developer, Cloud Enthusiast, Graphic Designer based in Biratnagar, Nepal."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ── CURSOR ───────────────────────────────────── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ── NAVBAR ───────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">SM<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero"       class="nav-link">Home</a></li>
+      <li><a href="#about"      class="nav-link">About</a></li>
+      <li><a href="#skills"     class="nav-link">Skills</a></li>
+      <li><a href="#projects"   class="nav-link">Projects</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#education"  class="nav-link">Education</a></li>
+      <li><a href="#contact"    class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="tag-dot"></span>
+        Available for Internship
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line">Sujal</span>
+        <span class="name-line accent">Mandal</span>
+      </h1>
+      <div class="hero-roles">
+        <span class="role-static">I'm a </span>
+        <span class="role-dynamic" id="roleDynamic"></span>
+      </div>
+      <p class="hero-bio">
+        IT Student & Developer from <strong>Biratnagar, Nepal</strong> building real-world
+        web applications, deploying on cloud platforms, and designing digital experiences.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="Sujal_Mandal_CV.pdf" download="Sujal_Mandal_CV.pdf" class="btn-outline">⬇ Download CV</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span>5+</span><small>Projects Built</small></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span>AWS</span><small>Cloud Deployed</small></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span>3+</span><small>Years Freelancing</small></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-wrap">
+        <div class="avatar-ring"></div>
+        <div class="avatar-ring ring2"></div>
+        <div class="avatar-core">
+          <div class="avatar-initials">SM</div>
+        </div>
+        <div class="float-badge badge1">⚡ JavaScript</div>
+        <div class="float-badge badge2">☁️ AWS</div>
+        <div class="float-badge badge3">🎨 UI Design</div>
+        <div class="float-badge badge4">🗄️ MySQL</div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll down</span>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ─────────────────────────────────────── -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-tag">Who I Am</div>
+      <h2 class="section-title">About <span class="accent">Me</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm <strong>Sujal Mandal</strong>, an Information Technology student at
+            <strong>Biratnagar International College</strong>, Nepal. I'm passionate about
+            building web applications that solve real problems — from movie discovery platforms
+            to weather dashboards and student management systems.
+          </p>
+          <p>
+            Beyond coding, I work as a <strong>freelance graphic designer and photographer</strong>,
+            bringing a creative eye to everything I build. I've deployed projects on
+            <strong>AWS (S3, EC2, CloudFront)</strong> and <strong>Vercel</strong>, and I'm
+            always pushing myself to learn new technologies.
+          </p>
+          <p>
+            I'm currently seeking a <strong>paid IT internship</strong> where I can contribute
+            immediately and grow alongside an experienced team.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight">📍 Biratnagar, Nepal</div>
+            <div class="highlight">🎓 IT Student (2024–Present)</div>
+            <div class="highlight">💼 Open to Paid Internship</div>
+            <div class="highlight">🌐 Available Immediately</div>
+          </div>
+          <div class="about-links">
+            <a href="mailto:Sujaleyy12@gmail.com" class="about-link">✉ Sujaleyy12@gmail.com</a>
+            <a href="tel:+9779817363902" class="about-link">📞 +977 9817363902</a>
+            <a href="https://github.com/sujal0305" target="_blank" class="about-link">🐙 github.com/sujal0305</a>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="about-card" data-delay="0">
+            <div class="ac-icon">🚀</div>
+            <h4>Fast Learner</h4>
+            <p>Self-taught AWS, REST APIs, and full-stack development alongside college coursework.</p>
+          </div>
+          <div class="about-card" data-delay="100">
+            <div class="ac-icon">💡</div>
+            <h4>Problem Solver</h4>
+            <p>I turn complex requirements into clean, functional applications that just work.</p>
+          </div>
+          <div class="about-card" data-delay="200">
+            <div class="ac-icon">🎨</div>
+            <h4>Creative Eye</h4>
+            <p>3+ years of design and photography work means I build things that look as good as they function.</p>
+          </div>
+          <div class="about-card" data-delay="300">
+            <div class="ac-icon">☁️</div>
+            <h4>Cloud Aware</h4>
+            <p>Experience deploying on AWS S3, EC2, CloudFront, IAM — not just localhost projects.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ─────────────────────────────────────── -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-tag">What I Know</div>
+      <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title">🌐 Frontend</h3>
+          <div class="skill-bars">
+            <div class="skill-bar"><span>HTML5 & CSS3</span><div class="bar"><div class="bar-fill" data-pct="92"></div></div><span class="pct">92%</span></div>
+            <div class="skill-bar"><span>JavaScript (ES6+)</span><div class="bar"><div class="bar-fill" data-pct="78"></div></div><span class="pct">78%</span></div>
+            <div class="skill-bar"><span>Responsive Design</span><div class="bar"><div class="bar-fill" data-pct="88"></div></div><span class="pct">88%</span></div>
+            <div class="skill-bar"><span>React.js (Basic)</span><div class="bar"><div class="bar-fill" data-pct="45"></div></div><span class="pct">45%</span></div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title">☁️ Cloud & Tools</h3>
+          <div class="skill-bars">
+            <div class="skill-bar"><span>AWS S3 & CloudFront</span><div class="bar"><div class="bar-fill" data-pct="70"></div></div><span class="pct">70%</span></div>
+            <div class="skill-bar"><span>AWS EC2 & IAM</span><div class="bar"><div class="bar-fill" data-pct="55"></div></div><span class="pct">55%</span></div>
+            <div class="skill-bar"><span>Git & GitHub</span><div class="bar"><div class="bar-fill" data-pct="75"></div></div><span class="pct">75%</span></div>
+            <div class="skill-bar"><span>Vercel Deployment</span><div class="bar"><div class="bar-fill" data-pct="85"></div></div><span class="pct">85%</span></div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title">🗄️ Backend & DB</h3>
+          <div class="skill-bars">
+            <div class="skill-bar"><span>MySQL & SQL</span><div class="bar"><div class="bar-fill" data-pct="75"></div></div><span class="pct">75%</span></div>
+            <div class="skill-bar"><span>REST API Integration</span><div class="bar"><div class="bar-fill" data-pct="82"></div></div><span class="pct">82%</span></div>
+            <div class="skill-bar"><span>Python (Basic)</span><div class="bar"><div class="bar-fill" data-pct="50"></div></div><span class="pct">50%</span></div>
+            <div class="skill-bar"><span>C / C++</span><div class="bar"><div class="bar-fill" data-pct="60"></div></div><span class="pct">60%</span></div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title">🎨 Design & Media</h3>
+          <div class="skill-bars">
+            <div class="skill-bar"><span>UI / UX Design</span><div class="bar"><div class="bar-fill" data-pct="80"></div></div><span class="pct">80%</span></div>
+            <div class="skill-bar"><span>Canva & Adobe Tools</span><div class="bar"><div class="bar-fill" data-pct="88"></div></div><span class="pct">88%</span></div>
+            <div class="skill-bar"><span>Photography</span><div class="bar"><div class="bar-fill" data-pct="85"></div></div><span class="pct">85%</span></div>
+            <div class="skill-bar"><span>Photo Editing</span><div class="bar"><div class="bar-fill" data-pct="82"></div></div><span class="pct">82%</span></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Tech chips -->
+      <div class="tech-chips">
+        <span class="chip">HTML5</span><span class="chip">CSS3</span>
+        <span class="chip">JavaScript</span><span class="chip">React</span>
+        <span class="chip">MySQL</span><span class="chip">Python</span>
+        <span class="chip">AWS S3</span><span class="chip">AWS EC2</span>
+        <span class="chip">CloudFront</span><span class="chip">IAM</span>
+        <span class="chip">Git</span><span class="chip">GitHub</span>
+        <span class="chip">Vercel</span><span class="chip">REST API</span>
+        <span class="chip">Responsive Design</span><span class="chip">Canva</span>
+        <span class="chip">MS Office</span><span class="chip">Linux</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ───────────────────────────────────── -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-tag">What I've Built</div>
+      <h2 class="section-title">My <span class="accent">Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="pc-glow"></div>
+          <div class="pc-header">
+            <span class="pc-icon">🎬</span>
+            <span class="pc-tag">Featured</span>
+          </div>
+          <h3>CineVault</h3>
+          <p>A cinematic movie discovery app with live TMDB API data, search, genre filters, movie detail modals with cast, trailer links, and a favorites system.</p>
+          <div class="pc-tech">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TMDB API</span><span>Vercel</span>
+          </div>
+          <div class="pc-links">
+            <a href="https://cinevault-movie-app.vercel.app" target="_blank" class="pc-btn-live">🚀 Live Demo</a>
+            <a href="https://github.com/sujal0305/cinevault-movie-app" target="_blank" class="pc-btn-gh">GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="pc-header">
+            <span class="pc-icon">🎭</span>
+            <span class="pc-tag tag-purple">CRUD</span>
+          </div>
+          <h3>ReelTalk</h3>
+          <p>Movie review platform where users browse movies, write star-rated reviews with titles and tags, and manage their review collection with full CRUD operations.</p>
+          <div class="pc-tech">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>LocalStorage</span>
+          </div>
+          <div class="pc-links">
+            <a href="https://reeltalk-movie-review.vercel.app" target="_blank" class="pc-btn-live">🚀 Live Demo</a>
+            <a href="https://github.com/sujal0305/reeltalk-movie-review" target="_blank" class="pc-btn-gh">GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="pc-header">
+            <span class="pc-icon">🌤️</span>
+            <span class="pc-tag tag-blue">API</span>
+          </div>
+          <h3>SkyPulse</h3>
+          <p>Real-time weather dashboard with auto-location detection, 8 dynamic themes, hourly & 5-day forecast, Air Quality Index, and smart weather tips.</p>
+          <div class="pc-tech">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>OpenWeather API</span>
+          </div>
+          <div class="pc-links">
+            <a href="https://skypulse-weather-app-three.vercel.app" target="_blank" class="pc-btn-live">🚀 Live Demo</a>
+            <a href="https://github.com/sujal0305/skypulse-weather-app" target="_blank" class="pc-btn-gh">GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="pc-header">
+            <span class="pc-icon">📚</span>
+            <span class="pc-tag tag-green">CRUD</span>
+          </div>
+          <h3>EduTrack</h3>
+          <p>Student record management system with full CRUD, search & filter, grade tracking, live stats dashboard, and CSV export functionality.</p>
+          <div class="pc-tech">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>MySQL</span>
+          </div>
+          <div class="pc-links">
+            <a href="https://edutrack-crud-app.vercel.app" target="_blank" class="pc-btn-live">🚀 Live Demo</a>
+            <a href="https://github.com/sujal0305/edutrack-crud-app" target="_blank" class="pc-btn-gh">GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="pc-header">
+            <span class="pc-icon">🗄️</span>
+            <span class="pc-tag tag-orange">Database</span>
+          </div>
+          <h3>Student DB System</h3>
+          <p>Relational database system for managing academic records, designed with MySQL using normalised schema, JOIN queries, and optimised CRUD operations.</p>
+          <div class="pc-tech">
+            <span>MySQL</span><span>SQL</span><span>Database Design</span>
+          </div>
+          <div class="pc-links">
+            <a href="https://github.com/sujal0305" target="_blank" class="pc-btn-gh">GitHub</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ─────────────────────────────────── -->
+  <section class="section section-dark" id="experience">
+    <div class="container">
+      <div class="section-tag">Work History</div>
+      <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3>Freelance Graphic Designer</h3>
+                <p class="tl-company">Self-Employed · Biratnagar, Nepal</p>
+              </div>
+              <span class="tl-date">Apr 2022 — Present</span>
+            </div>
+            <ul class="tl-list">
+              <li>Designed 20+ digital promotional materials, banners, and social media graphics for paying clients.</li>
+              <li>Managed full client lifecycle: requirement gathering, design, feedback, and delivery.</li>
+              <li>Consistently met deadlines across multiple simultaneous projects.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Canva</span><span>Adobe Tools</span><span>Social Media Design</span><span>Client Communication</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3>Freelance Photographer & Photo Editor</h3>
+                <p class="tl-company">Self-Employed · Biratnagar, Nepal</p>
+              </div>
+              <span class="tl-date">Dec 2023 — Present</span>
+            </div>
+            <ul class="tl-list">
+              <li>Shot and edited commercial photos for events, products, and portrait clients.</li>
+              <li>Performed professional retouching and colour grading.</li>
+              <li>Organised and delivered large digital content libraries to clients.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Photography</span><span>Photo Editing</span><span>Colour Grading</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCATION ──────────────────────────────────── -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-tag">Academic Background</div>
+      <h2 class="section-title">My <span class="accent">Education</span></h2>
+      <div class="edu-grid">
+
+        <div class="edu-card active-edu">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-body">
+            <span class="edu-status">Currently Enrolled</span>
+            <h3>Certificate of Higher Education — Information Technology</h3>
+            <p class="edu-school">Biratnagar International College · Nepal</p>
+            <p class="edu-date">Jan 2024 – Present</p>
+            <p class="edu-desc">Core modules: Web Development, DBMS, Computer Networks, Software Development, Operating Systems, OOP. Actively building a project portfolio alongside studies.</p>
+            <div class="edu-tags">
+              <span>Web Development</span><span>DBMS</span><span>Networking</span><span>OOP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon">📖</div>
+          <div class="edu-body">
+            <span class="edu-status completed">Completed</span>
+            <h3>Certificate of Higher Education — Commerce</h3>
+            <p class="edu-school">Merryland College · Biratnagar, Nepal</p>
+            <p class="edu-date">Jan 2021 – Jan 2023</p>
+            <p class="edu-desc">Built strong foundations in business communication, accounting principles, and analytical thinking — skills that complement my technical work.</p>
+            <div class="edu-tags">
+              <span>Business Communication</span><span>Accounting</span><span>Analytics</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ────────────────────────────────────── -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title">Contact <span class="accent">Me</span></h2>
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <p class="contact-intro">I'm actively looking for a <strong>paid IT internship</strong>. If you have an opportunity or just want to connect, feel free to reach out!</p>
+          <div class="contact-items">
+            <a href="mailto:Sujaleyy12@gmail.com" class="contact-item">
+              <span class="ci-icon">✉️</span>
+              <div><strong>Email</strong><p>Sujaleyy12@gmail.com</p></div>
+            </a>
+            <a href="tel:+9779817363902" class="contact-item">
+              <span class="ci-icon">📞</span>
+              <div><strong>Phone</strong><p>+977 9817363902</p></div>
+            </a>
+            <a href="https://github.com/sujal0305" target="_blank" class="contact-item">
+              <span class="ci-icon">🐙</span>
+              <div><strong>GitHub</strong><p>github.com/sujal0305</p></div>
+            </a>
+            <div class="contact-item">
+              <span class="ci-icon">📍</span>
+              <div><strong>Location</strong><p>Biratnagar, Nepal 56613</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+            <div class="cf-row">
+              <div class="cf-group">
+                <label>Your Name</label>
+                <input type="text" id="cfName" placeholder="John Doe" required/>
+              </div>
+              <div class="cf-group">
+                <label>Your Email</label>
+                <input type="email" id="cfEmail" placeholder="john@company.com" required/>
+              </div>
+            </div>
+            <div class="cf-group">
+              <label>Subject</label>
+              <input type="text" id="cfSubject" placeholder="Internship Opportunity / Project Inquiry"/>
+            </div>
+            <div class="cf-group">
+              <label>Message</label>
+              <textarea id="cfMessage" rows="5" placeholder="Tell me about the opportunity or project…" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary cf-submit">Send Message ✉️</button>
+            <p class="cf-note" id="cfNote"></p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">SM<span class="dot">.</span></div>
+      <p>Built with ❤️ by <strong>Sujal Mandal</strong> · Biratnagar, Nepal</p>
+      <p class="footer-sub">Web Developer · Cloud Enthusiast · Available for Internship</p>
+      <div class="footer-links">
+        <a href="mailto:Sujaleyy12@gmail.com">Email</a>
+        <a href="https://github.com/sujal0305" target="_blank">GitHub</a>
+        <a href="tel:+9779817363902">Phone</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
